@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Infraestrutura · GEL Marau</title>
+<meta name="description" content="Conheça toda a estrutura do GEL Marau — piscinas, esportes, salões, áreas externas e muito mais." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="infraestrutura" data-nav-theme="dark">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Infraestrutura</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">23.000 m² · primeiro mundo</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<!-- HERO -->
+<section class="relative min-h-[80vh] flex items-end overflow-hidden bg-night text-cream pt-32" data-hero>
+  <div class="absolute inset-0">
+    <img data-hero-img data-hero-bg src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=2000&q=80" alt="Piscina térmica" class="w-full h-[115%] object-cover opacity-70" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="relative w-full max-w-8xl mx-auto px-6 lg:px-10 pb-20">
+    <div class="max-w-5xl">
+      <div data-hero-fade class="flex items-center gap-4 mb-8">
+        <span class="block w-10 h-px bg-aqua"></span>
+        <span class="eyebrow text-aqua-soft">Infraestrutura · 23.000 m²</span>
+      </div>
+      <h1 class="heading-mega text-[12vw] sm:text-[10vw] lg:text-[8rem]">
+        <span data-hero-reveal class="block overflow-hidden"><span class="block">Tudo o que</span></span>
+        <span data-hero-reveal class="block overflow-hidden"><span class="block italic font-light text-aqua-soft">um clube</span></span>
+        <span data-hero-reveal class="block overflow-hidden"><span class="block">precisa ter.</span></span>
+      </h1>
+    </div>
+  </div>
+</section>
+
+<!-- SEÇÃO PISCINAS -->
+<section class="bg-paper py-24 lg:py-36">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-16">
+      <div class="lg:col-span-4">
+        <div class="font-display italic text-aqua text-2xl mb-4">01</div>
+        <div class="roman-tag mb-6"><span>águas do GEL</span></div>
+        <h2 class="heading-display text-4xl lg:text-6xl">Piscinas para <em class="italic-display text-aqua">todas</em> as idades.</h2>
+      </div>
+      <div class="lg:col-span-8 lg:pl-10 self-end">
+        <p class="body-lead">A piscina térmica coberta de 25m × 10,5m permite uso o ano todo, com hidroginástica e natação. No verão, as piscinas externas adulta e infantil viram o coração do clube.</p>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-4" data-stagger>
+      <div data-stagger-item class="lg:col-span-2 aspect-[16/10] media-zoom rounded-3xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=1600&q=80" alt="Piscina térmica" class="w-full h-full object-cover" />
+      </div>
+      <div data-stagger-item class="aspect-[16/10] lg:aspect-auto media-zoom rounded-3xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=80" alt="Piscina externa" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEÇÃO ESPORTES -->
+<section class="bg-deep text-cream py-24 lg:py-36 bg-grain">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-16">
+      <div class="lg:col-span-4">
+        <div class="font-display italic text-aqua-soft text-2xl mb-4">02</div>
+        <div class="roman-tag mb-6"><span>esportes</span></div>
+        <h2 class="heading-display text-4xl lg:text-6xl">Para todas as <em class="italic-display text-aqua-soft">modalidades</em>.</h2>
+      </div>
+      <div class="lg:col-span-8 lg:pl-10 self-end">
+        <p class="body-lead text-cream/70">Quadras de tênis, padel, futebol 7, beach tennis, vôlei de areia (cobertas e descobertas), bocha, academia completa e salão de esportes.</p>
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" data-stagger>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow text-aqua-soft">2 quadras</span>
+        <div>
+          <div class="font-display text-3xl">Tênis</div>
+          <p class="text-cream/60 text-xs mt-1">saibro · pintura</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-aqua text-night rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow">2 quadras</span>
+        <div>
+          <div class="font-display text-3xl">Padel</div>
+          <p class="text-night/70 text-xs mt-1">cobertas</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow text-aqua-soft">2 campos</span>
+        <div>
+          <div class="font-display text-3xl">Futebol 7</div>
+          <p class="text-cream/60 text-xs mt-1">grama natural</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-gold text-night rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow">4 quadras</span>
+        <div>
+          <div class="font-display text-3xl">Beach Tennis</div>
+          <p class="text-night/70 text-xs mt-1">vôlei · areia</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow text-aqua-soft">2 canchas</span>
+        <div>
+          <div class="font-display text-3xl">Bocha</div>
+          <p class="text-cream/60 text-xs mt-1">cobertas</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-cream text-night rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow">completa</span>
+        <div>
+          <div class="font-display text-3xl">Academia</div>
+          <p class="text-night/60 text-xs mt-1">musculação · ginástica</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow text-aqua-soft">caminhódromo</span>
+        <div>
+          <div class="font-display text-3xl">Trilha</div>
+          <p class="text-cream/60 text-xs mt-1">caminhada · corrida</p>
+        </div>
+      </div>
+      <div data-stagger-item class="bg-aqua-soft/20 border border-aqua-soft/30 rounded-3xl p-6 aspect-[3/4] flex flex-col justify-between">
+        <span class="eyebrow text-aqua-soft">salão</span>
+        <div>
+          <div class="font-display text-3xl">Esportes</div>
+          <p class="text-cream/60 text-xs mt-1">indoor · multiuso</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEÇÃO SOCIAL -->
+<section class="bg-paper py-24 lg:py-36">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-16">
+      <div class="lg:col-span-4">
+        <div class="font-display italic text-gold text-2xl mb-4">03</div>
+        <div class="roman-tag mb-6"><span>social</span></div>
+        <h2 class="heading-display text-4xl lg:text-6xl">Para celebrar <em class="italic-display text-gold">os grandes momentos</em>.</h2>
+      </div>
+      <div class="lg:col-span-8 lg:pl-10 self-end">
+        <p class="body-lead">O salão nobre acolhe casamentos, bailes de gala, comendas e jantares. Sauna seca e a vapor, restaurante, bar, sala de jogos e quiosques externos com churrasqueira e pia completam a experiência.</p>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-4" data-stagger>
+      <div data-stagger-item class="aspect-[3/4] media-zoom rounded-3xl overflow-hidden relative">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1200&q=80" alt="Salão de festas" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-night/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 text-cream">
+          <div class="font-display text-2xl">Salão Nobre</div>
+          <div class="eyebrow opacity-80 mt-1">eventos · bailes</div>
+        </div>
+      </div>
+      <div data-stagger-item class="aspect-[3/4] media-zoom rounded-3xl overflow-hidden relative">
+        <img src="https://images.unsplash.com/photo-1552083375-1447ce886485?auto=format&fit=crop&w=1200&q=80" alt="Sauna" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-night/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 text-cream">
+          <div class="font-display text-2xl">Sauna</div>
+          <div class="eyebrow opacity-80 mt-1">seca · vapor</div>
+        </div>
+      </div>
+      <div data-stagger-item class="aspect-[3/4] media-zoom rounded-3xl overflow-hidden relative">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80" alt="Restaurante" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-night/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 text-cream">
+          <div class="font-display text-2xl">Restaurante & Bar</div>
+          <div class="eyebrow opacity-80 mt-1">gastronomia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTA COMPLETA -->
+<section class="bg-cream py-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-12">
+      <div class="roman-tag mb-6 inline-flex"><span>lista completa</span></div>
+      <h2 class="heading-display text-4xl lg:text-6xl">A estrutura, ponto a ponto.</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-1 max-w-5xl mx-auto" data-stagger>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">01</span>Piscina térmica coberta 25×10,5m</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">02</span>Piscina externa adulta</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">03</span>Piscina externa infantil</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">04</span>Academia de ginástica</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">05</span>Restaurante e Bar</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">06</span>Salão de festas com copa</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">07</span>Sauna seca e a vapor</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">08</span>Sala de jogos</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">09</span>2 campos de futebol 7</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">10</span>Caminhódromo</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">11</span>2 canchas de bocha cobertas</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">12</span>2 quadras de tênis</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">13</span>2 quadras de vôlei/beach tennis</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">14</span>2 quadras cobertas vôlei/beach</div>
+      <div data-stagger-item class="flex gap-4 py-4 border-b border-deep/10"><span class="font-mono text-xs text-aqua mt-1">15</span>2 quadras de Padel</div>
+      <div data-stagger-item class="flex gap-4 py-4"><span class="font-mono text-xs text-aqua mt-1">16</span>Quiosques com churrasqueira</div>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

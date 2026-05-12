@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eleições GEL 2026</title>
+<meta name="description" content="Eleições GEL 2026 — Convocação para Votação." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="institucional" data-nav-theme="dark">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Eleições 2026</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">homologação · convocação</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<!-- HERO -->
+<section class="relative min-h-[80vh] flex items-end overflow-hidden bg-deep text-cream pt-32 bg-grain" data-hero>
+  <svg class="absolute right-10 top-20 w-[500px] opacity-15 hidden lg:block text-aqua" viewBox="0 0 100 100" fill="none">
+    <text x="50" y="80" text-anchor="middle" font-family="Fraunces" font-size="80" font-style="italic" fill="currentColor" stroke="currentColor" stroke-width="0.4">2026</text>
+  </svg>
+  <div class="relative w-full max-w-8xl mx-auto px-6 lg:px-10 pb-20">
+    <div class="max-w-5xl">
+      <div data-hero-fade class="flex items-center gap-4 mb-8">
+        <span class="block w-10 h-px bg-aqua"></span>
+        <span class="eyebrow text-aqua-soft">Comunicado oficial · 16/03/2026</span>
+      </div>
+      <h1 class="heading-mega text-[12vw] sm:text-[10vw] lg:text-[8.5rem]">
+        <span data-hero-reveal class="block overflow-hidden"><span class="block">Eleições</span></span>
+        <span data-hero-reveal class="block overflow-hidden"><span class="block italic font-light text-aqua-soft">GEL 2026.</span></span>
+      </h1>
+      <p data-hero-fade class="body-lead text-cream/80 max-w-xl mt-6">Homologação Definitiva · Convocação para Votação dos sócios titulares do GEL.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-paper py-24 lg:py-32">
+  <div class="max-w-4xl mx-auto px-6 lg:px-10 space-y-12">
+
+    <article data-anim="fade-up">
+      <span class="eyebrow text-aqua">homologação</span>
+      <h2 class="font-display text-3xl lg:text-5xl mt-3 mb-6">Homologação definitiva das chapas</h2>
+      <p class="text-mute leading-relaxed">
+        A Comissão Eleitoral do Grêmio Esportivo Liberdade torna pública a homologação definitiva das chapas inscritas para o pleito de 2026, atendidos todos os requisitos previstos no Estatuto Social.
+      </p>
+    </article>
+
+    <article data-anim="fade-up">
+      <span class="eyebrow text-aqua">convocação</span>
+      <h2 class="font-display text-3xl lg:text-5xl mt-3 mb-6">Convocação para votação</h2>
+      <p class="text-mute leading-relaxed">
+        Ficam todos os sócios titulares quites com suas obrigações sociais convocados a comparecer no dia da votação, na sede do Clube, munidos de documento de identificação com foto. A votação ocorrerá nos termos do Capítulo das Eleições do Estatuto Social.
+      </p>
+    </article>
+
+    <div class="grid sm:grid-cols-3 gap-6 my-10" data-stagger>
+      <div data-stagger-item class="bg-cream rounded-2xl p-6 text-center">
+        <div class="eyebrow text-aqua mb-2">data</div>
+        <div class="font-display text-2xl">a definir</div>
+      </div>
+      <div data-stagger-item class="bg-cream rounded-2xl p-6 text-center">
+        <div class="eyebrow text-aqua mb-2">local</div>
+        <div class="font-display text-2xl">Sede do GEL</div>
+      </div>
+      <div data-stagger-item class="bg-cream rounded-2xl p-6 text-center">
+        <div class="eyebrow text-aqua mb-2">documentação</div>
+        <div class="font-display text-2xl">RG ou CNH</div>
+      </div>
+    </div>
+
+    <div class="bg-deep text-cream rounded-3xl p-10 lg:p-12" data-anim="fade-up">
+      <span class="eyebrow text-aqua-soft mb-4 block">acompanhe</span>
+      <h3 class="font-display text-2xl lg:text-3xl mb-6">Mantenha-se informado sobre as eleições</h3>
+      <p class="text-cream/70 mb-8">Para informações detalhadas, consulte a secretaria do clube ou aguarde os comunicados oficiais.</p>
+      <a href="contato.html" class="btn btn-aqua">Falar com a secretaria</a>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

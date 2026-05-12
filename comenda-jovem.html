@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>XXXIII Comenda Jovem 2025 · GEL Marau</title>
+<meta name="description" content="Baile da XXXIII Comenda Jovem do GEL — 08 de novembro de 2025." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="comendas" data-nav-theme="dark">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>XXXIII Comenda Jovem</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">08 de novembro · 2025</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-end overflow-hidden bg-night text-cream pt-32" data-hero>
+  <div class="absolute inset-0">
+    <img data-hero-img data-hero-bg src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=2000&q=80" alt="Comenda Jovem" class="w-full h-[115%] object-cover opacity-50" />
+    <div class="hero-overlay"></div>
+  </div>
+  <svg class="absolute right-10 top-32 w-[300px] opacity-20 hidden lg:block text-aqua-soft" viewBox="0 0 100 100" fill="none">
+    <text x="50" y="80" text-anchor="middle" font-family="Fraunces" font-size="80" font-style="italic" fill="currentColor" stroke="currentColor" stroke-width="0.4">XXXIII</text>
+  </svg>
+  <div class="relative w-full max-w-8xl mx-auto px-6 lg:px-10 pb-20">
+    <div class="max-w-5xl">
+      <div data-hero-fade class="flex items-center gap-4 mb-8">
+        <span class="block w-10 h-px bg-aqua"></span>
+        <span class="eyebrow text-aqua-soft">Tradição desde 1990 · Comenda Jovem</span>
+      </div>
+      <div data-hero-reveal class="overflow-hidden mb-2"><span class="block font-display italic text-aqua-soft text-3xl">XXXIII</span></div>
+      <h1 class="heading-mega text-[15vw] sm:text-[12vw] lg:text-[9rem] mb-6">
+        <span data-hero-reveal class="block overflow-hidden"><span class="block">Comenda</span></span>
+        <span data-hero-reveal class="block overflow-hidden"><span class="block italic font-light text-aqua-soft">Jovem</span></span>
+        <span data-hero-reveal class="block overflow-hidden"><span class="block">2025.</span></span>
+      </h1>
+      <div data-hero-fade class="flex flex-wrap items-center gap-6 text-cream/80">
+        <span class="font-mono text-sm tracking-widest">08 · 11 · 2025</span>
+        <span class="block w-1 h-1 rounded-full bg-aqua"></span>
+        <span>Salão Nobre · GEL Marau</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="bg-paper py-24 lg:py-36">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16">
+      <div class="lg:col-span-5">
+        <div class="roman-tag mb-6"><span>desde 1990</span></div>
+        <h2 class="heading-display text-4xl lg:text-6xl">A celebração da <em class="italic-display text-aqua">juventude</em> marauense.</h2>
+      </div>
+      <div class="lg:col-span-7 lg:pl-10">
+        <p class="body-lead mb-6">
+          A Comenda Jovem do GEL teve início em 1990, complementando a tradição das comendas iniciadas em 1985. É a versão para a juventude — uma noite memorável que homenageia jovens casais que se destacam na vida social do clube e da cidade.
+        </p>
+        <p class="body-lead">
+          Mais que um baile: é um rito de passagem celebrado em grande estilo no Salão Nobre, sempre com decoração temática e produção de gala.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASAIS COMENDADORES -->
+<section class="bg-deep text-cream py-24 lg:py-36 bg-grain">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-16">
+      <div class="roman-tag mb-6 inline-flex"><span>casais comendadores 2025</span></div>
+      <h2 class="heading-display text-4xl lg:text-7xl">Os homenageados <em class="italic-display text-aqua-soft">desta edição</em>.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-8">
+        <div class="font-display italic text-aqua-soft text-3xl mb-4">01</div>
+        <div class="font-display text-xl leading-tight">Thallison Esberce<br/><span class="text-cream/70">& Maiara Coradi</span></div>
+      </div>
+      <div data-stagger-item class="bg-aqua text-night rounded-3xl p-8">
+        <div class="font-display italic text-night text-3xl mb-4">02</div>
+        <div class="font-display text-xl leading-tight">Luiz Vitório Scariot<br/><span class="text-night/80">& Marina P. Santin</span></div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-8">
+        <div class="font-display italic text-aqua-soft text-3xl mb-4">03</div>
+        <div class="font-display text-xl leading-tight">Lucas Borghetti Araldi<br/><span class="text-cream/70">& Gabriela K. Scortegagna</span></div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-8">
+        <div class="font-display italic text-aqua-soft text-3xl mb-4">04</div>
+        <div class="font-display text-xl leading-tight">Vinicius Pagnussat<br/><span class="text-cream/70">& Giovania Pires Marosin</span></div>
+      </div>
+      <div data-stagger-item class="bg-deep-2/50 border border-cream/10 rounded-3xl p-8 lg:col-span-2 lg:col-start-2">
+        <div class="font-display italic text-aqua-soft text-3xl mb-4">05</div>
+        <div class="font-display text-xl leading-tight">Ricardo Pieta Oliveira<br/><span class="text-cream/70">& Letícia Bugança</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LINHA DO TEMPO -->
+<section class="bg-cream py-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-16">
+      <div class="roman-tag mb-6 inline-flex"><span>edições anteriores</span></div>
+      <h2 class="heading-display text-4xl lg:text-6xl">A jornada das <em class="italic-display text-aqua">comendas jovens</em>.</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger>
+      <div data-stagger-item class="border-t border-deep pt-4">
+        <div class="font-mono text-xs text-mute mb-2">2014</div>
+        <div class="font-display text-3xl">XXIV</div>
+      </div>
+      <div data-stagger-item class="border-t border-deep pt-4">
+        <div class="font-mono text-xs text-mute mb-2">2015</div>
+        <div class="font-display text-3xl">XXV</div>
+      </div>
+      <div data-stagger-item class="border-t border-deep pt-4">
+        <div class="font-mono text-xs text-mute mb-2">2016</div>
+        <div class="font-display text-3xl">XXVI</div>
+      </div>
+      <div data-stagger-item class="border-t border-aqua pt-4">
+        <div class="font-mono text-xs text-aqua mb-2">2019</div>
+        <div class="font-display text-3xl text-aqua">XXIX</div>
+      </div>
+      <div data-stagger-item class="border-t border-deep pt-4">
+        <div class="font-mono text-xs text-mute mb-2">2023</div>
+        <div class="font-display text-3xl">XXXI</div>
+      </div>
+      <div data-stagger-item class="border-t border-deep pt-4">
+        <div class="font-mono text-xs text-mute mb-2">2024</div>
+        <div class="font-display text-3xl">XXXII</div>
+      </div>
+      <div data-stagger-item class="border-t-2 border-aqua pt-4">
+        <div class="font-mono text-xs text-aqua mb-2">2025 · agora</div>
+        <div class="font-display text-3xl text-aqua italic">XXXIII</div>
+      </div>
+      <div data-stagger-item class="border-t border-deep/30 pt-4 opacity-60">
+        <div class="font-mono text-xs text-mute mb-2">2026 · próxima</div>
+        <div class="font-display text-3xl">XXXIV</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

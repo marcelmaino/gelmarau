@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Localização · GEL Marau</title>
+<meta name="description" content="Veja como chegar ao Grêmio Esportivo Liberdade — Marau/RS." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="contato">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Localização</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">marau · rs · brasil</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<section class="pt-40 pb-12 bg-paper">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-7">
+        <div class="roman-tag mb-6"><span>como chegar</span></div>
+        <h1 class="heading-display text-5xl lg:text-8xl">Estamos <em class="italic-display text-aqua">aqui</em>.</h1>
+      </div>
+      <div class="lg:col-span-5">
+        <p class="body-lead">Rua Clemente Gaspodini, 65 — Marau · Rio Grande do Sul. No coração da serra gaúcha.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="rounded-3xl overflow-hidden h-[60vh] lg:h-[75vh] border border-deep/10 relative" data-anim="fade-up">
+      <iframe
+        src="https://www.google.com/maps?q=Gr%C3%AAmio+Esportivo+Liberdade+Marau+RS&output=embed"
+        class="w-full h-full"
+        style="border:0;filter:grayscale(0.2) contrast(1.05);"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6 mt-10" data-stagger>
+      <div data-stagger-item class="bg-cream rounded-3xl p-8">
+        <span class="eyebrow text-aqua">endereço</span>
+        <div class="font-display text-2xl mt-3 leading-tight">Rua Clemente Gaspodini, 65<br/>Marau · RS</div>
+      </div>
+      <div data-stagger-item class="bg-cream rounded-3xl p-8">
+        <span class="eyebrow text-aqua">telefone</span>
+        <a href="tel:+555433426650" class="font-display text-2xl mt-3 inline-block hover:text-aqua transition">(54) 3342-6650</a>
+      </div>
+      <div data-stagger-item class="bg-deep text-cream rounded-3xl p-8">
+        <span class="eyebrow text-aqua-soft">portaria</span>
+        <div class="font-display text-2xl mt-3 leading-tight">seg-sáb 7:30–22:00<br/><span class="text-cream/60 text-base">dom & feriados 8:00–20:00</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Horários · GEL Marau</title>
+<meta name="description" content="Horários de funcionamento do GEL Marau — portaria, secretaria, piscinas, academia, sauna e demais áreas." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="horarios">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Horários</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">funcionamento · áreas</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<!-- HEADER -->
+<section class="pt-40 pb-16 bg-paper">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-7">
+        <div class="roman-tag mb-6"><span>funcionamento</span></div>
+        <h1 class="heading-display text-5xl lg:text-8xl">Horários <em class="italic-display text-aqua">do GEL</em>.</h1>
+      </div>
+      <div class="lg:col-span-5">
+        <p class="body-lead">Cada área do clube tem seu horário próprio. Confira abaixo a programação completa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULES -->
+<section class="bg-cream py-16 lg:py-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10 space-y-16">
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-deep">
+        <h2 class="font-display text-3xl lg:text-5xl">Portaria</h2>
+        <span class="eyebrow text-aqua">acesso ao clube</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead>
+            <tr><th>Dia</th><th>Manhã & Tarde</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="day">Segunda a Sábado</td><td>7:30h às 22:00h</td></tr>
+            <tr><td class="day">Domingo & Feriados</td><td>8:00h às 20:00h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-deep">
+        <h2 class="font-display text-3xl lg:text-5xl">Secretaria</h2>
+        <span class="eyebrow text-aqua">administração</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Manhã</th><th>Tarde</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda a Sexta</td><td>8:15h às 12:00h</td><td>13:00h às 17:00h</td></tr>
+            <tr><td class="day">Sábado</td><td>8:15h às 12:00h</td><td>—</td></tr>
+            <tr><td class="day">Domingo & Feriados</td><td colspan="2">Fechada</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-aqua">
+        <h2 class="font-display text-3xl lg:text-5xl">Piscina <em class="italic-display text-aqua">Térmica</em></h2>
+        <span class="eyebrow text-aqua">o ano todo</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Manhã</th><th>Tarde / Noite</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda</td><td colspan="2">Fechada</td></tr>
+            <tr><td class="day">Terça a Sexta</td><td>9:00h às 11:20h</td><td>13:30h às 21:50h</td></tr>
+            <tr><td class="day">Sábado, Domingo & Feriados</td><td>9:00h às 11:20h</td><td>13:30h às 19:50h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-aqua">
+        <h2 class="font-display text-3xl lg:text-5xl">Piscina <em class="italic-display text-aqua">Externa</em></h2>
+        <span class="eyebrow text-aqua">temporada de verão</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Horário</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda</td><td>Fechada</td></tr>
+            <tr><td class="day">Terça a Sexta</td><td>9:00h às 21:50h</td></tr>
+            <tr><td class="day">Sábado, Domingo & Feriados</td><td>9:00h às 19:50h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-gold">
+        <h2 class="font-display text-3xl lg:text-5xl">Academia</h2>
+        <span class="eyebrow text-gold">musculação · ginástica</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Manhã</th><th>Tarde / Noite</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda a Sexta</td><td>7:30h às 11:00h</td><td>16:00h às 21:00h</td></tr>
+            <tr><td class="day">Sábado</td><td>7:30h às 11:00h</td><td>—</td></tr>
+            <tr><td class="day">Domingo & Feriados</td><td colspan="2">Fechada</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-aqua">
+        <h2 class="font-display text-3xl lg:text-5xl">Hidroginástica</h2>
+        <span class="eyebrow text-aqua">terças & quintas</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Aula 1</th><th>Aula 2</th><th>Aula 3</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Terça e Quinta</td><td>9:10h às 9:45h</td><td>14:00h às 14:45h</td><td>18:30h às 19:15h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-deep">
+        <h2 class="font-display text-3xl lg:text-5xl">Sauna</h2>
+        <span class="eyebrow text-aqua">seca · vapor</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Horário</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda</td><td>Fechada</td></tr>
+            <tr><td class="day">Terça a Sexta</td><td>17:00h às 21:00h</td></tr>
+            <tr><td class="day">Sábado, Domingo & Feriados</td><td>16:00h às 19:30h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-aqua">
+        <h2 class="font-display text-3xl lg:text-5xl">Natação Infantil</h2>
+        <span class="eyebrow text-aqua">quartas & sextas</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Turma 1</th><th>Turma 2</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Quarta e Sexta</td><td>17:45h às 18:25h</td><td>18:30h às 19:15h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div data-anim="fade-up">
+      <div class="flex items-baseline justify-between gap-4 mb-6 pb-4 border-b border-deep">
+        <h2 class="font-display text-3xl lg:text-5xl">Salão de Esportes</h2>
+        <span class="eyebrow text-aqua">indoor · multiuso</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="gel-schedule">
+          <thead><tr><th>Dia</th><th>Horário</th></tr></thead>
+          <tbody>
+            <tr><td class="day">Segunda</td><td>Fechado</td></tr>
+            <tr><td class="day">Terça a Sábado</td><td>9:00h às 24:00h</td></tr>
+            <tr><td class="day">Domingo & Feriados</td><td>9:00h às 19:30h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eventos · GEL Marau</title>
+<meta name="description" content="Calendário de eventos do GEL Marau — bailes, comendas, assembleias, campeonatos e os grandes momentos do clube." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="eventos">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Eventos</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">grandes momentos · gel</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<!-- HEADER -->
+<section class="pt-40 pb-16 bg-paper">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-7">
+        <div class="roman-tag mb-6"><span>agenda</span></div>
+        <h1 class="heading-display text-5xl lg:text-8xl">Os <em class="italic-display text-aqua">grandes momentos</em>.</h1>
+      </div>
+      <div class="lg:col-span-5">
+        <p class="body-lead">Bailes, comendas, assembleias e campeonatos — a agenda viva do clube em quase um século de história.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUE PRÓXIMO EVENTO -->
+<section class="bg-deep text-cream py-16 lg:py-24 bg-grain">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 aspect-[16/10] media-zoom rounded-3xl overflow-hidden" data-anim="fade-up">
+        <img src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?auto=format&fit=crop&w=1600&q=80" alt="Próximo evento" class="w-full h-full object-cover" />
+      </div>
+      <div class="lg:col-span-5" data-anim="fade-up" data-delay="0.15">
+        <span class="eyebrow text-aqua">próximo evento</span>
+        <h2 class="heading-display text-4xl lg:text-6xl mt-4 mb-6">Baile da <em class="italic-display text-aqua-soft">XXXIII</em> Comenda Jovem</h2>
+        <div class="flex items-center gap-3 text-cream/70 mb-6">
+          <span class="font-mono text-sm">08 · 11 · 2025</span>
+          <span class="block w-1 h-1 rounded-full bg-aqua"></span>
+          <span>Salão Nobre · GEL</span>
+        </div>
+        <p class="text-cream/70 leading-relaxed mb-8">O tradicional baile da Comenda Jovem acontece nas dependências do Grêmio Esportivo Liberdade, celebrando os cinco casais comendadores da edição.</p>
+        <a href="comenda-jovem.html" class="btn btn-aqua btn-arrow">
+          Ver detalhes
+          <span class="arrow"><svg viewBox="0 0 16 16" fill="none" width="16" height="16"><path d="M2 8h12m0 0L9 3m5 5L9 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTA DE EVENTOS -->
+<section class="bg-paper py-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="flex items-baseline justify-between mb-12">
+      <h2 class="heading-display text-3xl lg:text-5xl">Histórico <em class="italic-display text-aqua">recente</em>.</h2>
+      <div class="hidden md:flex gap-3 text-xs">
+        <span class="px-3 py-1.5 rounded-full bg-deep text-cream eyebrow">todos</span>
+        <span class="px-3 py-1.5 rounded-full border border-deep/20 text-deep eyebrow">comendas</span>
+        <span class="px-3 py-1.5 rounded-full border border-deep/20 text-deep eyebrow">bailes</span>
+        <span class="px-3 py-1.5 rounded-full border border-deep/20 text-deep eyebrow">esportes</span>
+      </div>
+    </div>
+
+    <div class="space-y-1" data-stagger>
+      <!-- Cada evento é uma linha grande estilo editorial -->
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">08 · 11 · 2025</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Baile da XXXIII Comenda Jovem</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre · GEL</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">24 · 03 · 2024</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Assembleia Geral Ordinária — Convocação</div>
+        <div class="lg:col-span-2 text-mute text-sm">Rua Clemente Gaspodini, 65</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">16 · 09 · 2023</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Baile da XXXI Comenda Jovem do GEL</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">05 · 08 · 2023</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">XXXIV Baile da Saudade</div>
+        <div class="lg:col-span-2 text-mute text-sm">GEL Marau</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">05 · 08 · 2023</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Coroação da Soberana <em class="italic-display text-gold">Marina Pegoretti Santin</em></div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">28 · 07 · 2023</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Lançamento do tema da XXXI Comenda Jovem</div>
+        <div class="lg:col-span-2 text-mute text-sm">GEL Marau</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">30 · 05 · 2021</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Assembleia Geral Ordinária 2021 — Virtual</div>
+        <div class="lg:col-span-2 text-mute text-sm">Acesso virtual</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">25 · 11 · 2020</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Temporada de Verão 2020 / 2021</div>
+        <div class="lg:col-span-2 text-mute text-sm">GEL Marau</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">05 · 10 · 2019</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Baile XXIX Comenda Jovem do GEL</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">22 · 04 · 2018</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Campeonato GEL de Futebol 7 — 2018</div>
+        <div class="lg:col-span-2 text-mute text-sm">Campos do GEL</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">07 · 04 · 2017</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Coroação Rainha do GEL</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">25 · 02 · 2017</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Carnaval Old Style 2017</div>
+        <div class="lg:col-span-2 text-mute text-sm">GEL</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">14 · 05 · 2016</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">XXXI Comenda do GEL</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">02 · 04 · 2016</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">Jantar Baile dos 20 Anos do GEL</div>
+        <div class="lg:col-span-2 text-mute text-sm">Salão Nobre</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+
+      <a href="#" data-stagger-item class="group grid lg:grid-cols-12 gap-4 py-6 border-t border-b border-deep/10 hover:bg-cream/60 transition-colors px-2 -mx-2 rounded-2xl">
+        <div class="lg:col-span-2 font-mono text-sm text-mute">17 · 10 · 2015</div>
+        <div class="lg:col-span-7 font-display text-2xl lg:text-3xl group-hover:text-aqua transition-colors leading-tight">XXVIII Baile da Saudade</div>
+        <div class="lg:col-span-2 text-mute text-sm">GEL Marau</div>
+        <div class="lg:col-span-1 text-right"><span class="link-underline text-deep">→</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

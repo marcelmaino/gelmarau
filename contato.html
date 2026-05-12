@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contato · GEL Marau</title>
+<meta name="description" content="Fale com o Grêmio Esportivo Liberdade — Marau/RS. Visite o clube ou entre em contato." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { deep: '#0b2545','deep-2': '#0f3461', night: '#061425', aqua: '#0fb5ba','aqua-soft': '#7dd3dc','aqua-mist': '#d6f0f2', gold: '#c8a75a','gold-soft': '#e9d6a3', cream: '#f7f3ea', paper: '#fbf8f1', ink: '#061425', mute: '#4a5b73' },
+  fontFamily: { display: ['Fraunces', 'serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+  maxWidth: { '8xl': '88rem' }
+}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-paper text-ink" data-page="contato">
+
+<div class="gel-loader" data-loader>
+  <div class="text-center">
+    <div class="font-display italic text-2xl sm:text-3xl text-cream/90 mb-4" data-loader-text>Fale conosco</div>
+    <div class="text-cream/40 text-[0.65rem] tracking-[0.4em] uppercase">visite · ligue · escreva</div>
+  </div>
+  <div class="gel-loader-bar"></div>
+</div>
+
+<div data-partial="nav"></div>
+
+<section class="pt-40 pb-16 bg-paper">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-8">
+        <div class="roman-tag mb-6"><span>fale conosco</span></div>
+        <h1 class="heading-display text-5xl lg:text-8xl">Vamos <em class="italic-display text-aqua">conversar</em>?</h1>
+      </div>
+      <div class="lg:col-span-4">
+        <p class="body-lead">Para informações sobre associação, eventos, locação do salão de festas ou qualquer dúvida sobre o GEL.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-cream py-24">
+  <div class="max-w-8xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-12">
+
+      <!-- Form -->
+      <form class="lg:col-span-7 space-y-2" data-anim="fade-up">
+        <div class="grid md:grid-cols-2 gap-6 mb-8">
+          <div>
+            <label class="eyebrow text-mute mb-2 block">nome</label>
+            <input type="text" required class="gel-input" placeholder="Seu nome completo" />
+          </div>
+          <div>
+            <label class="eyebrow text-mute mb-2 block">e-mail</label>
+            <input type="email" required class="gel-input" placeholder="seu@email.com" />
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mb-8">
+          <div>
+            <label class="eyebrow text-mute mb-2 block">telefone</label>
+            <input type="tel" class="gel-input" placeholder="(54) 9 0000-0000" />
+          </div>
+          <div>
+            <label class="eyebrow text-mute mb-2 block">assunto</label>
+            <select class="gel-input">
+              <option>Associação</option>
+              <option>Locação de salão</option>
+              <option>Eventos & Comendas</option>
+              <option>Esportes</option>
+              <option>Outros</option>
+            </select>
+          </div>
+        </div>
+        <div class="mb-10">
+          <label class="eyebrow text-mute mb-2 block">mensagem</label>
+          <textarea rows="5" class="gel-input resize-none" placeholder="Escreva sua mensagem..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-arrow">
+          Enviar mensagem
+          <span class="arrow"><svg viewBox="0 0 16 16" fill="none" width="16" height="16"><path d="M2 8h12m0 0L9 3m5 5L9 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </button>
+      </form>
+
+      <!-- Info Lateral -->
+      <aside class="lg:col-span-5 space-y-12" data-anim="fade-up" data-delay="0.1">
+        <div class="bg-deep text-cream rounded-3xl p-10 bg-grain relative overflow-hidden">
+          <svg class="absolute -bottom-10 -right-10 w-[200px] opacity-10 text-aqua" viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="98" stroke="currentColor"/>
+            <circle cx="100" cy="100" r="80" stroke="currentColor"/>
+            <circle cx="100" cy="100" r="60" stroke="currentColor"/>
+          </svg>
+          <div class="relative">
+            <span class="eyebrow text-aqua-soft mb-4 block">visite o clube</span>
+            <div class="font-display text-3xl mb-4 leading-tight">Rua Clemente<br/>Gaspodini, 65</div>
+            <div class="text-cream/70">Marau · RS</div>
+            <a href="localizacao.html" class="link-underline text-aqua-soft mt-6 inline-flex">Ver no mapa</a>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow text-mute mb-3 block">telefone</span>
+          <a href="tel:+555433426650" class="font-display text-3xl text-deep hover:text-aqua transition">(54) 3342-6650</a>
+        </div>
+
+        <div>
+          <span class="eyebrow text-mute mb-3 block">e-mail</span>
+          <a href="mailto:atendimento@gelmarau.com.br" class="font-display text-2xl text-deep hover:text-aqua transition break-all">atendimento@gelmarau.com.br</a>
+        </div>
+
+        <div>
+          <span class="eyebrow text-mute mb-3 block">redes sociais</span>
+          <div class="flex gap-3">
+            <a href="#" class="w-12 h-12 rounded-full border border-deep/20 flex items-center justify-center hover:bg-deep hover:text-cream transition">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.5-4.5-10-10-10S2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12z"/></svg>
+            </a>
+            <a href="#" class="w-12 h-12 rounded-full border border-deep/20 flex items-center justify-center hover:bg-deep hover:text-cream transition">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div data-partial="footer"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/partials.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
